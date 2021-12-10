@@ -37,8 +37,8 @@ Legacy VEX cortex :-) Gamla og nýja vinna saman búið til project "legacy" þa
 1. Project Legacy1: Látið vélmennið fara eftir línu og stoppa 20 cm frá tening . Veljið 3 wire tólið til að velja þessa sensora: LineTracktor og RangeFinder
 1. Project Legacy2: Látið vélmennið keyra þar til fyrirstaða er 20 cm frá og beygja þá 90° til hægri eða vinstri (random),látið vélmenni bíða eftir ljósi þ.e stoppa ef lítið ljós. Notið 3 wire Light og RangeFinder.
 
-# Lokaverkefnitökum 35%
-## Keppnin
+# Lokaverkefni 35%
+## Keppnin "Tower takeover"
 Vegna covid 19 þá eru við hér þ.e misst af 2 keppnum en við tökum upp þráðin hér Kynnið ykkur [þetta](https://www.youtube.com/watch?v=_JVQOiw_OUU)
 Hér eru reglunar , kynnið ykkur þær vel þ.e nýtið ykkur þær (hakka) til að fá sem flest stig :-) [reglur](https://content.vexrobotics.com/docs/vrc-tower-takeover/GameManual-20190816.pdf)
 Það verða einstaklings lið minni vélmenni og hópa lið með stærri vélmenni stigagjöf er samkvæmt keppnisreglum
