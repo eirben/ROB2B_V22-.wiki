@@ -37,4 +37,5 @@ Legacy VEX cortex :-) Gamla og nýja vinna saman búið til project "legacy" þa
 1. Project Legacy1: Látið vélmennið fara eftir línu og stoppa 20 cm frá tening . Veljið 3 wire tólið til að velja þessa sensora: LineTracktor og RangeFinder
 1. Project Legacy2: Látið vélmennið keyra þar til fyrirstaða er 20 cm frá og beygja þá 90° til hægri eða vinstri (random),látið vélmenni bíða eftir ljósi þ.e stoppa ef lítið ljós. Notið 3 wire Light og RangeFinder.
 
-# Lokaverkefni
+# Lokaverkefni 35%
+Keppninn
