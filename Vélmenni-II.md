@@ -17,7 +17,7 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnað
 1. Stillingar, kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
 1. Búið til project og stillið vélmenið miðað við 4 mótora [sjá hér:](https://kb.vex.com/hc/en-us/articles/360038182431-Configuring-a-4-Motor-Drivetrain-in-VEXcode-Pro-V5)  Hafið port 1 og 2 fyrir vinstrihlið, 3 og 4 hægrihlið. Hafið GIRO hlutfall 6:1 600 rpm sem er mjög mikill snúningshraðihraði :-)
 1. Teiknið upp braut á blað og látið vélmennið keyra eftir henni á golfi, hafa minnst 5 90° beygjur og lengd brautar minnst 6m breydd brautar er 10% meira en breidd vélmennis. Hafið allar lengdir á hverjum legg í teikningu forritð í samræmi við það þ.e vélmennið leysir þraut miðað við teikningu ykkar.
-## bjargir:
+## Bjargir:
 - Í Vex pro skoðið File Open examples moving forward og File Open examples turning left 90° og right 90°
 # Verkefni 3
 texti
