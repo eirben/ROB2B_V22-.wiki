@@ -19,11 +19,14 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnað
 1. Teiknið upp braut á blað og látið vélmennið keyra eftir henni á golfi, hafa minnst 5 90° beygjur og lengd brautar minnst 6m breydd brautar er 10% meira en breidd vélmennis. Hafið allar lengdir á hverjum legg í teikningu forritð í samræmi við það þ.e vélmennið leysir þraut miðað við teikningu ykkar.
 * Bjargir: 
 Í Vex pro skoðið File Open examples moving forward og File Open examples turning left 90° og right 90°
+
 # Verkefni 3 20%
 Vision sensor:
 Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
-1. Búið til verkefni sem byggir á þessu: File-Open examples- Optical Sensing í Vex pro, sækið Grænan, bláann og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
+1. Búið til verkefni sem byggir á þessu: File-Open examples- Optical Sensing í Vex pro.
+- Sækið Grænan, bláann og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
 - vélmennið á að prenta á skjá á íslensku það sem það skynjar
+
 1. Búið til nýtt project sem lætur vélmennið elta aðeins blánn tening en stoppar þegar vélmennið er innan 20 cm fá tening
 1. Búið til projcet sem flokkar teninga eftir lit og setu hvern lit á ákveðin stað.
 - Skoðið: File-Open Examples - Using the Arm og Using Claw
