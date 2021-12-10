@@ -31,7 +31,6 @@ Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/36
 1. Búið til projcet sem flokkar teninga eftir lit og setu hvern lit á ákveðin stað.
 - Skoðið: File-Open Examples - Using the Arm og Using Claw
 
-- 
 # Verkefni 4
 texti
 - 
