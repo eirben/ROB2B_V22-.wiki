@@ -39,4 +39,4 @@ Legacy VEX cortex :-) Gamla og nýja vinna saman búið til project "legacy" þa
 
 # Lokaverkefnitökum 35%
 ## Keppnin
-Vegna covid 19 þá eru við hér þ.e mist af 2 keppnum en við tökum upp þráðin hér Kynnið ykkur [þetta](https://www.youtube.com/watch?v=_JVQOiw_OUU)
+Vegna covid 19 þá eru við hér þ.e misst af 2 keppnum en við tökum upp þráðin hér Kynnið ykkur [þetta](https://www.youtube.com/watch?v=_JVQOiw_OUU)
