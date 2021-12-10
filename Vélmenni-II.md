@@ -4,9 +4,9 @@
 
 # Verkefni 1 15%
 Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis. Uppsetning á hugbúnaði setja saman og keyra. Samsetning er stór hluti af verkefninu , vandið vel samsetningu því hæfni og geta vélmennis ræðst af því hve vel tekst til. Ef ykkur líst ekki vel á vélmenni sem þið fáið afhent takið þá hluti sem ekki eru góðir og setjið aftur saman, eða jafnvel byggið upp aftur frá grunni.
-1. Búið til repo sem heitir "vélmenni II" gerið það private 10stig
-1. Gerið mig af collabriator "eirben" 10stig
-1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English)10stig
+1. Búið til repo sem heitir "vélmenni II" gerið það private 10 stig
+1. Gerið mig af collabriator "eirben" 10 stig
+1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English)10 stig
 1. Setja saman einstaklings vélmenni "legacy" [Leiðbeiningar](https://content.vexrobotics.com/docs/v5-clawbot-legacy-build-instructions.pdf)70 stig
 1. Setja saman einstaklings vélmenni V5 [Leiðbeiningar](https://content.vexrobotics.com/docs/V5-Clawbot-BuildInstructions-0720.pdf)70 stig
 1. Setja saman keppnisvélmenni sjá leiðbeiningar í kitti 70 stig
@@ -25,16 +25,16 @@ Vision sensor:
 Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
 1. Búið til verkefni sem byggir á þessu: File-Open examples- Optical Sensing í Vex pro.
 Sækið Grænan, bláan og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
-vélmennið á að prenta á skjá á íslensku það sem það skynjar 30stig
+vélmennið á að prenta á skjá á íslensku það sem það skynjar 30 stig
 1. Búið til project sem birtir videofeed frá vélmenni í símann ykkar :-) . Skoðið [þetta](https://kb.vex.com/hc/en-us/articles/360055918272--Connecting-the-V5-Vision-Sensor-to-a-Mobile-Device) 20 stig
-1. Búið til nýtt project sem lætur vélmennið elta aðeins bláan tening en stoppar þegar vélmennið er innan 20 cm fá tening, hint ath skoðið hvað W(with) og H(Hight) er í config vision þegar teningur er 20 cm frá.30 stig
+1. Búið til nýtt project sem lætur vélmennið elta aðeins bláan tening en stoppar þegar vélmennið er innan 20 cm fá tening, hint ath skoðið hvað W(with) og H(Hight) er í config vision þegar teningur er 20 cm frá. 30 stig
 1. Búið til projcet sem flokkar teninga eftir lit og setu hvern lit á ákveðin stað þ.e bláan í bláan reit rauðan í rauðan reit o.s.fr
-- Skoðið: File-Open Examples - Using the Arm og Using Claw 30 stig
+- Skoðið: File-Open Examples - Using the Arm og Using Claw. 30 stig
 
 # Verkefni 4 15%
 Legacy VEX cortex :-) Gamla og nýja vinna saman búið til project "legacy" þar sem sem við notum gömlu vélmennin með V5 controller
 Þessi vélmenni eru með potientoMeter, UltraSonic, lineSensor encoder og bumperSwitch og eða LimitSwitch og giro.  
-1. Project Legacy1: Látið vélmennið fara eftir línu og stoppa 20 cm frá tening . Veljið 3 wire tólið til að velja þessa sensora: LineTracktor og RangeFinder 50 stig
+1. Project Legacy1: Látið vélmennið fara eftir línu og stoppa 20 cm frá tening . Veljið 3 wire tólið til að velja þessa sensora: LineTracktor og RangeFinder. 50 stig
 1. Project Legacy2: Látið vélmennið keyra þar til fyrirstaða er 20 cm frá og beygja þá 90° til hægri eða vinstri (random),látið vélmenni bíða eftir ljósi þ.e stoppa ef lítið ljós. Notið 3 wire Light og RangeFinder. 50 stig
 
 # Lokaverkefni 35%
