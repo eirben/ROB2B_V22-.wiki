@@ -7,7 +7,7 @@ Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notað
 1. Búið til repo sem heitir "vélmenni II" gerið það private
 1. Gerið mig af collabriator "eirben" 
 1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English)
-1. Setjasaman einstaklings vélmenni "legacy" [Leiðbeiningar](https://content.vexrobotics.com/docs/v5-clawbot-legacy-build-instructions.pdf)
+1. Setja saman einstaklings vélmenni "legacy" [Leiðbeiningar](https://content.vexrobotics.com/docs/v5-clawbot-legacy-build-instructions.pdf)
 1. Setja saman einstaklings vélmenni V5 [Leiðbeiningar](https://content.vexrobotics.com/docs/V5-Clawbot-BuildInstructions-0720.pdf)
 1. Setja saman keppnisvélmenni sjá leiðbeiningar í kitti
 
