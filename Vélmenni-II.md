@@ -6,7 +6,8 @@ Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notað
 1. Setja saman keppnisvélmenni sjá leiðbeiningar í kitti
 
 # Verkefni 2
-texti
+Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
+1. Stinningar, kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
 # Verkefni 3
 texti
 # Verkefni 4
