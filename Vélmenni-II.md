@@ -1,9 +1,10 @@
 # Skil á verkefnum
-1. Hvert verkefni hefur sitt md skjal t.d verkefni1.md o.s.fr þar á að vera kóði og mynd af vélmenni leysa verkefni og video ef á við
-1. Skila skal slóð í git á Innu við hvert verkefni
+1. Hvert verkefni hefur sitt .md skjal í github t.d verkefni1.md o.s.fr þar á að vera kóði og mynd af vélmenni leysa verkefni og video ef á við á
+1. Skila skal slóð í git á Innu fyrir hvert verkefni
 
 # Verkefni1 15%
-Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis. Uppsetning á hugbúnaði setja saman og keyra. Samsetning er stór hluti af verkefninu , vandið vel samsetningu því hæfni og geta vélmennis ræðst af því hve vel tekst til. Ef ykkur líst ekki vel á vélmenni sem þið fáið afhent takið þá hluti sem ekki eru góðir og setjið aftur saman, eða jafnvel byggið upp aftur frá grunni.
+Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis.
+Uppsetning á hugbúnaði setja saman og keyra. Samsetning er stór hluti af verkefninu , vandið vel samsetningu því hæfni og geta vélmennis ræðst af því hve vel tekst til. Ef ykkur líst ekki vel á vélmenni sem þið fáið afhent takið þá hluti sem ekki eru góðir og setjið aftur saman, eða jafnvel byggið upp aftur frá grunni.
 1. Búið til repo sem heitir "vélmenni II" gerið það private 10 stig
 1. Gerið mig af collabriator "eirben" 10 stig
 1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English)10 stig
