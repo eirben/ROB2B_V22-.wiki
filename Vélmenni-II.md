@@ -23,6 +23,10 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnað
 Vision sensor:
 Kynnið ykkur vision sensor sjá hér:[Sjá hér](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
 texti
+
+- 
 # Verkefni 4
 texti
+- 
+
 # Lokaverkefni
