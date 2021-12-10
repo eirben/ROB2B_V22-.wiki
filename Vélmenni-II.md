@@ -19,7 +19,9 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnað
 1. Teiknið upp braut á blað og látið vélmennið keyra eftir henni á golfi, hafa minnst 5 90° beygjur og lengd brautar minnst 6m breydd brautar er 10% meira en breidd vélmennis. Hafið allar lengdir á hverjum legg í teikningu forritð í samræmi við það þ.e vélmennið leysir þraut miðað við teikningu ykkar.
 * Bjargir: 
 Í Vex pro skoðið File Open examples moving forward og File Open examples turning left 90° og right 90°
-# Verkefni 3
+# Verkefni 3 20%
+Vision sensor:
+Kynnið ykkur vision sensor sjá hér:[Sjá hér](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
 texti
 # Verkefni 4
 texti
