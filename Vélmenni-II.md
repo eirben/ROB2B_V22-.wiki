@@ -43,8 +43,9 @@ Vegna covid 19 þá eru við hér þ.e misst af 2 keppnum en við tökum upp þr
 Hér eru reglunar , kynnið ykkur þær vel þ.e nýtið ykkur þær (hakka) til að fá sem flest stig :-) [reglur](https://content.vexrobotics.com/docs/vrc-tower-takeover/GameManual-20190816.pdf)
 Það verða einstaklings lið minni vélmenni og hópa lið með stærri vélmenni stigagjöf er samkvæmt keppnisreglum
 einkunn:
-stigagjög keppni: 50%
-Stigagjöf hönnun: 20%
-Stiggjög forritun:30%
+
+- stigagjög keppni: 50%
+- Stigagjöf hönnun: 20%
+- Stiggjög forritun:30%
 breyting er gerð í samráði við nemendur :-)
 
