@@ -1,16 +1,16 @@
-## Skil á verkefnum
+# Skil á verkefnum
 - hvert verkefni hefur sitt md skjal t.d verkefni1.md o.s.fr þar á að vera kóði og mynd af vélmenni leysa verkefni og video ef á við
 - Skila skal slóð í git á Innu
 - Repó á að vera private
 - Gerið mig af collabriator "eirben"
-## Verkefni 1 10%
+# Verkefni 1 10%
 Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis. Uppsetning á hugbúnaði setja saman og keyra.
 1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English)
 1. Setjasaman einstaklings vélmenni "legacy" [Leiðbeiningar](https://content.vexrobotics.com/docs/v5-clawbot-legacy-build-instructions.pdf)
 1. Setja saman einstaklings vélmenni V5 [Leiðbeiningar](https://content.vexrobotics.com/docs/V5-Clawbot-BuildInstructions-0720.pdf)
 1. Setja saman keppnisvélmenni sjá leiðbeiningar í kitti
 
-## Verkefni 2
+# Verkefni 2
 Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
 1. Að búa til nýtt [verkefni](https://kb.vex.com/hc/en-us/articles/360036286671-Creating-a-New-Project-in-VEXcode-Pro-V5)
 1. Stillingar, kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
