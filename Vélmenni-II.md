@@ -3,7 +3,7 @@
 1. Skila skal slóð í git á Innu við hvert verkefni
 
 # Verkefni 1 15%
-Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis. Uppsetning á hugbúnaði setja saman og keyra.
+Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis. Uppsetning á hugbúnaði setja saman og keyra. Samsetning er stór hluti af verkefninu , vandið vel samsetningu því hæfni og geta vélmennis ræðst af því hve vel tekst til. Ef ykkur líst ekki vel á vélmenni sem þið fáið afhent takið þá hluti sem ekki eru góðir og setjið aftur saman, eða jafnvel byggið upp aftur frá grunni.
 1. Búið til repo sem heitir "vélmenni II" gerið það private
 1. Gerið mig af collabriator "eirben" 
 1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English)
@@ -14,7 +14,7 @@ Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notað
 # Verkefni 2 15%
 Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum á hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
 1. Að búa til nýtt [verkefni](https://kb.vex.com/hc/en-us/articles/360036286671-Creating-a-New-Project-in-VEXcode-Pro-V5)
-1. Stillingar, kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
+1. Stillingar, stillingar þar að gaumgefa því drivetrain ræðst af hve breit, langt og stærð hjóla, allir param ráðast af þessu kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
 1. Búið til project og stillið vélmenið miðað við 4 mótora [sjá hér:](https://kb.vex.com/hc/en-us/articles/360038182431-Configuring-a-4-Motor-Drivetrain-in-VEXcode-Pro-V5)  Hafið port 1 og 2 fyrir vinstrihlið, 3 og 4 hægrihlið. Hafið GIRO hlutfall 6:1 600 rpm sem er mjög mikill snúningshraðihraði :-) Bætið við mótor fyrir arm veljið port 5 og claw veljið port 6 
 1. Teiknið upp braut á blað og látið vélmennið keyra eftir henni á golfi, hafa minnst 5 90° beygjur og lengd brautar minnst 6m breidd brautar er 10% meira en breidd vélmennis. Hafið allar lengdir á hverjum legg í teikningu forritð í samræmi við það þ.e vélmennið leysir þraut miðað við teikningu ykkar. Látið vélmenni lyfta armi upp 60° og opna og loka kló þegar komið er á brautar enda. Hafið sömu stillingar og í lið 3.
 * Bjargir: 
