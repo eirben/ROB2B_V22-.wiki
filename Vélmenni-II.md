@@ -38,4 +38,4 @@ Legacy VEX cortex :-) Gamla og nýja vinna saman búið til project "legacy" þa
 1. Project Legacy2: Látið vélmennið keyra þar til fyrirstaða er 20 cm frá og beygja þá 90° til hægri eða vinstri (random),látið vélmenni bíða eftir ljósi þ.e stoppa ef lítið ljós. Notið 3 wire Light og RangeFinder.
 
 # Lokaverkefni 35%
-Keppninn
+## Keppnin
