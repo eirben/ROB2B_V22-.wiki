@@ -44,9 +44,9 @@ Hér eru reglunar , kynnið ykkur þær vel þ.e nýtið ykkur þær (hakka) til
 Það verða einstaklings lið minni vélmenni og hópa lið með stærri vélmenni stigagjöf er samkvæmt keppnisreglum
 einkunn:
 
-- stigagjög keppni: 50%
-- Stigagjöf hönnun: 20%
-- Stiggjöf forritun: 30%
+- stigagjög keppni: 70%
+- Stigagjöf hönnun: 10%
+- Stiggjöf forritun: 20%
 
 breyting er gerð í samráði við nemendur :-)
 
