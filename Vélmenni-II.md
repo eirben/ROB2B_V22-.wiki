@@ -7,6 +7,7 @@ Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notað
 
 # Verkefni 2
 Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
+1. Að búa til nýtt [verkefni](https://kb.vex.com/hc/en-us/articles/360036286671-Creating-a-New-Project-in-VEXcode-Pro-V5)
 1. Stinningar, kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
 # Verkefni 3
 texti
