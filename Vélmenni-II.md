@@ -1,4 +1,4 @@
-## Skil á verkefnum
+# Skil á verkefnum
 1  hvert verkefni hefur sitt md skjal t.d verkefni1.md o.s.fr þar á að vera kóði og mynd af vélmenni leysa verkefni og video ef á við
 1. Skila skal slóð í git á Innu
 
