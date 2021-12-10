@@ -31,8 +31,10 @@ vélmennið á að prenta á skjá á íslensku það sem það skynjar
 1. Búið til projcet sem flokkar teninga eftir lit og setu hvern lit á ákveðin stað þ.e bláan í bláan reit rauðan í rauðan reit o.s.fr
 - Skoðið: File-Open Examples - Using the Arm og Using Claw
 
-# Verkefni 4
-texti
+# Verkefni 4 15%
+Legacy VEX cortex :-) Gamla og nýja vinna saman búið til project "legacy" þar sem sem við notum gömlu vélmennin með V5 controller
+Þessi vélmenni eru með potientoMeter, UltraSonic, lineSensor encoder og bumperSwitch og eða LimitSwitch og giro.
+Látið vélmennið fara eftir línu og stoppa 20 cm frá tening 
 - 
 
 # Lokaverkefni
