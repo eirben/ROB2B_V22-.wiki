@@ -21,7 +21,7 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnað
 Í Vex pro skoðið File Open examples moving forward og File Open examples turning left 90° og right 90°
 # Verkefni 3 20%
 Vision sensor:
-Kynnið ykkur vision sensor sjá hér:[Sjá hér](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
+Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
 texti
 
 - 
