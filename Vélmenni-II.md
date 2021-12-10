@@ -10,6 +10,7 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnað
 1. Að búa til nýtt [verkefni](https://kb.vex.com/hc/en-us/articles/360036286671-Creating-a-New-Project-in-VEXcode-Pro-V5)
 1. Stillingar, kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
 1. Búið til project og stillið vélmenið miðað við 4 mótora [sjá hér:](https://kb.vex.com/hc/en-us/articles/360038182431-Configuring-a-4-Motor-Drivetrain-in-VEXcode-Pro-V5)
+1. Teiknið upp braut á blað og látið vélmennið keyra eftir henni á golfi sjá
 # Verkefni 3
 texti
 # Verkefni 4
