@@ -1,9 +1,9 @@
-# Verkefni 1 10%
-### Skil
+### Skil á verkefnum
 - hvert verkefni hefur sitt md skjal t.d verkefni1.md o.s.fr þar á að vera kóði og mynd af vélmenni leysa verkefni og video ef á við
 - Skila skal slóð í git á Innu
 - Repó á að vera private
 - Gerið mig af collabriator "eirben"
+# Verkefni 1 10%
 Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis. Uppsetning á hugbúnaði setja saman og keyra.
 1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English)
 1. Setjasaman einstaklings vélmenni "legacy" [Leiðbeiningar](https://content.vexrobotics.com/docs/v5-clawbot-legacy-build-instructions.pdf)
