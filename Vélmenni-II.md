@@ -22,7 +22,9 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnað
 # Verkefni 3 20%
 Vision sensor:
 Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
-texti
+1. Búið til verkefni sem byggir á þessu: File-Open examples- Optical Sensing í Vex pro, sækið Grænan, bláann og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
+- vélmennið á að prenta á skjá "Fann tening" ef hann skynjar tening
+- vélmennið á að prenta á skjá  "Fann rauðan,blánn eða grænan tening"  já eða nei
 
 - 
 # Verkefni 4
