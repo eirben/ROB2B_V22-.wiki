@@ -11,7 +11,7 @@ Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notað
 1. Setja saman einstaklings vélmenni V5 [Leiðbeiningar](https://content.vexrobotics.com/docs/V5-Clawbot-BuildInstructions-0720.pdf)
 1. Setja saman keppnisvélmenni sjá leiðbeiningar í kitti
 
-# Verkefni 2
+# Verkefni 2 10%
 Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
 1. Að búa til nýtt [verkefni](https://kb.vex.com/hc/en-us/articles/360036286671-Creating-a-New-Project-in-VEXcode-Pro-V5)
 1. Stillingar, kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
