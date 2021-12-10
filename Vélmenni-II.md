@@ -47,5 +47,6 @@ einkunn:
 - stigagjög keppni: 50%
 - Stigagjöf hönnun: 20%
 - Stiggjög forritun:30%
+
 breyting er gerð í samráði við nemendur :-)
 
