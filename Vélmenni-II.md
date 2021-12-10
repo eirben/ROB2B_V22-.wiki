@@ -24,9 +24,9 @@ Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnað
 Vision sensor:
 Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
 1. Búið til verkefni sem byggir á þessu: File-Open examples- Optical Sensing í Vex pro.
-- Sækið Grænan, bláann og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
-- vélmennið á að prenta á skjá á íslensku það sem það skynjar
-
+Sækið Grænan, bláann og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
+vélmennið á að prenta á skjá á íslensku það sem það skynjar
+1. Búið til project sem birtir videofeed frá vélmenni í símann ykkar :-) . Skoðið [þetta](https://kb.vex.com/hc/en-us/articles/360055918272--Connecting-the-V5-Vision-Sensor-to-a-Mobile-Device)
 1. Búið til nýtt project sem lætur vélmennið elta aðeins blánn tening en stoppar þegar vélmennið er innan 20 cm fá tening
 1. Búið til projcet sem flokkar teninga eftir lit og setu hvern lit á ákveðin stað.
 - Skoðið: File-Open Examples - Using the Arm og Using Claw
