@@ -12,7 +12,7 @@ Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notað
 1. Setja saman keppnisvélmenni sjá leiðbeiningar í kitti
 
 # Verkefni 2 10%
-Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum í hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
+Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum á hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
 1. Að búa til nýtt [verkefni](https://kb.vex.com/hc/en-us/articles/360036286671-Creating-a-New-Project-in-VEXcode-Pro-V5)
 1. Stillingar, kynnið ykkur þetta [Config](https://kb.vex.com/hc/en-us/sections/360007306471-Robot-Config)
 1. Búið til project og stillið vélmenið miðað við 4 mótora [sjá hér:](https://kb.vex.com/hc/en-us/articles/360038182431-Configuring-a-4-Motor-Drivetrain-in-VEXcode-Pro-V5)  Hafið port 1 og 2 fyrir vinstrihlið, 3 og 4 hægrihlið. Hafið GIRO hlutfall 6:1 600 rpm sem er mjög mikill snúningshraðihraði :-) Bætið við mótor fyrir arm veljið port 5 og claw veljið port 6 
