@@ -37,7 +37,7 @@ Sækið Grænan, bláan og rauðan tening úr keppnis kitti sem kennari lætur y
 vélmennið á að prenta á skjá á íslensku það sem það skynjar 30 stig
 1. Búið til project sem birtir videofeed frá vélmenni í símann ykkar :-) . Skoðið [þetta](https://kb.vex.com/hc/en-us/articles/360055918272--Connecting-the-V5-Vision-Sensor-to-a-Mobile-Device) 20 stig
 1. Búið til nýtt project sem lætur vélmennið elta aðeins bláan tening en stoppar þegar vélmennið er innan 20 cm fá tening, hint ath skoðið hvað W(with) og H(Hight) er í config vision þegar teningur er 20 cm frá. 30 stig
-1. Búið til projcet sem flokkar teninga eftir lit og setu hvern lit á ákveðin stað þ.e bláan í bláan reit rauðan í rauðan reit o.s.fr
+1. Búið til projcet sem flokkar teninga eftir lit og setur hvern lit á ákveðin stað þ.e bláan í bláan reit rauðan í rauðan reit o.s.fr
 - Skoðið: File-Open Examples - Using the Arm og Using Claw. 30 stig
 
 # Verkefni4 15%
