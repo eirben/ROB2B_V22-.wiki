@@ -1,7 +1,7 @@
 # Skil á verkefnum
 1. Hvert verkefni hefur sitt .md skjal í github t.d verkefni1.md o.s.fr þar á að vera kóði og mynd af vélmenni leysa verkefni og linkur í video.
 1. Skila skal slóð í git á Innu fyrir hvert verkefni
-1. Þegar gefin er Krækja (linkur) í lesefni þá er ætlast til að þið lesið og kynnið ykkur það vel ef þið skiljið ekki þá hafið samband við kennara.
+1. Þegar gefin er Krækja (linkur) í lesefni þá er ætlast til að þið lesið og kynnið ykkur það vel, ef þið skiljið ekki hafið þá samband við kennara.
 
 # Verkefni1 15%
 Markmið þessa verkefnis er að kynna ykkur allan vél og hugbúnað sem notaður er við smíði vex-keppnisvélmennis.
