@@ -11,8 +11,8 @@ Uppsetning á hugbúnaði setja saman og keyra. Samsetning er stór hluti af ver
 1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English)10 stig
 1. Setja saman einstaklings vélmenni "legacy" [Leiðbeiningar](https://content.vexrobotics.com/docs/v5-clawbot-legacy-build-instructions.pdf)70 stig
 1. Setja saman einstaklings vélmenni V5 [Leiðbeiningar](https://content.vexrobotics.com/docs/V5-Clawbot-BuildInstructions-0720.pdf)70 stig
-1. Setja saman keppnisvélmenni sjá leiðbeiningar [Hér](https://content.vexrobotics.com/docs/Lift_BuildInstructions.pdf og
-eða [Hér]()70 stig
+1. Setja saman keppnisvélmenni sjá leiðbeiningar [Hér](https://content.vexrobotics.com/docs/Lift_BuildInstructions.pdf) og
+eða [Hér](https://content.vexrobotics.com/docs/Stack_BuildInstructions.pdf)70 stig
 
 # Verkefni2 15%
 Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum á hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
