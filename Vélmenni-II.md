@@ -57,7 +57,7 @@ Hér eru reglunar , kynnið ykkur þær vel þ.e nýtið ykkur þær (hakka) til
 einkunn:
 
 - stigagjöf keppni: 70 stig
-- Stigagjöf hönnun: 10 stig
+- Stigagjöf hönnun og frágangur: 10 stig
 - Stiggjöf forritun: 20 stig
 
 breyting er gerð í samráði við nemendur :-)
