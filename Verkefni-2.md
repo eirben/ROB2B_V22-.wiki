@@ -1,4 +1,4 @@
-**Verkefni2 15%**
+### Verkefni2 15%
 Markmið þessa verkefnis er að kynna ykkur og æfa í stillingum á hugbúnaði og forritun vélmennis hvort sem er keppnis vélmenni eða einstaklings vélmenni
 
 Að búa til nýtt verkefni
