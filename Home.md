@@ -1,1 +1,2 @@
 Vélmenni II VEX 5 pro
+Í áfanganum leysa nemendur smærri verkefni og stórt verkefni sem nemendur hanna sjálfir með því umhverji  sem við á hverju sinni. Nemendur leysa verkefnið, gera verkáætlun þar sem gerð er verkefnalýsing, og verkefnið er brotið niður í minnstu einingar, listi gerður um auðlindir þ.e vébúnaður, hugbúnaður sem þarf, sauðakóði, kóði, prófanir og innleiðing. Öllu er steypt saman  í lokaskýrslu á því formi sem við á hverju sinni.
