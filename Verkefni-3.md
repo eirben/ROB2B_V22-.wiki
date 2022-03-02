@@ -1,5 +1,5 @@
-**Verkefni3 20%**
-Vision sensor:
+**Verkefni 3 20%**
+
 Vision sensor er eins og nafnið bendir til skynjar hluti þ.e hæð og breidd þeirra og fjarlægð þeirra er hægt að skynja einnig ef config skrá er rétt notuð. Vision sensor skynjar einnig mismunandi liti sem við nýtum okkur í verkefnum. Visionsensor getur einnig talið fjölda hluta sem hann skynjar hverju sinni.
 Kynnið ykkur vision sensor [Sjá hér:](https://kb.vex.com/hc/en-us/articles/360035951911-Using-the-Vision-Utility-with-the-V5-Vision-Sensor)
 1. Búið til verkefni sem byggir á þessu: File-Open examples- Optical Sensing í Vex pro.
