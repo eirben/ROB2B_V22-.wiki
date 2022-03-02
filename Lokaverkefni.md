@@ -8,8 +8,8 @@ Hér eru reglunar , kynnið ykkur þær vel þ.e nýtið ykkur þær (hakka) til
 Það verða einstaklings lið minni vélmenni og hópa lið með stærri vélmenni stigagjöf er samkvæmt keppnisreglum
 einkunn:
 
-- stigagjöf keppni: 70 stig
-- Stigagjöf hönnun og frágangur: 10 stig
-- Stiggjöf forritun: 20 stig
+- stigagjöf keppni: 40 stig
+- Stigagjöf hönnun og frágangur: 20 stig
+- Stiggjöf forritun: 40 stig
 
 breyting er gerð í samráði við nemendur :-)
