@@ -7,3 +7,18 @@ Skoðið þessar leiðbeinigar hér er [slóð](https://www.vexrobotics.com/v5/d
 
 ## Útvarpsbylgjur -WiFi
 Hér lesefni um WiFi á [VEX V5](https://kb.vex.com/hc/en-us/articles/360061110671-Understanding-the-V5-Robot-Radio) 
+
+## Tölvan (controler/CPU)
+Hér er lesefni um [V5 tölvuna](https://kb.vex.com/hc/en-us/articles/360060662352-Understanding-the-V5-Robot-Brain)
+
+## Rafhlaðan
+[Rafhlaðan](https://kb.vex.com/hc/en-us/articles/360060529912-Understanding-the-V5-Robot-Battery)
+
+## Fjarstýring
+[Fjarstýring](https://kb.vex.com/hc/en-us/articles/360060527672-Understanding-the-V5-Controller)
+
+## Mótorar
+[SmartMotor](https://kb.vex.com/hc/en-us/articles/360060929971-Understanding-V5-Smart-Motors)
+
+## Forritun í V5 pro
+[Forritun](https://kb.vex.com/hc/en-us/categories/360002333191-V5)
