@@ -6,4 +6,6 @@ Uppsetning á hugbúnaði setja saman og keyra. Samsetning er stór hluti af ver
 1. Gerið mig af collabriator "eirben" 10 stig
 1. Setjið upp VEXcode Pro V5 - v2.0.4 [Uppsetning á hugbúnaði](https://www.vexrobotics.com/vexcode-pro?q=&locale.name=English) 10 stig
 1. Setja saman keppnisvélmenni sjá leiðbeiningar [Hér](https://content.vexrobotics.com/docs/Lift_BuildInstructions.pdf) og
-eða [Hér](https://content.vexrobotics.com/docs/Stack_BuildInstructions.pdf) eftir því hvaða vélmenni þið viljið smíða. 70 stig
+eða [Hér](https://content.vexrobotics.com/docs/Stack_BuildInstructions.pdf) eftir því hvaða vélmenni þið viljið smíða.  60 stig
+1. Búið til möppu verkefni 1 í repo 5 stig
+1. Takið mynd af vélmenni og hafið í möppu verkefni 1 5 stig
