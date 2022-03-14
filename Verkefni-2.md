@@ -6,12 +6,10 @@ Að búa til nýtt verkefni
 Stillingar, gaumgefa því að drivetrain ræðst af hve breitt, langt vélmenni er og þvermál hjóla, allir param ráðast af þessu, kynnið ykkur þetta þá á ég við allt sem hér er Config og í ***File-Open Turtorials*** til þess að klára verkefni 2.
 
 **15 stig**
-* Configure visionsensor
+* Getting Started
 * Device setup-Drivetrain
 * Device Setup-Motors
 * Device Setup-Sensors
-* Getting Started
-* Tuning the Vision Sensor
 * Using Autocomplete
 
 **20 stig**
