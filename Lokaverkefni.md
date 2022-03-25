@@ -6,7 +6,7 @@
 Vegna covid 19 þá eru við hér þ.e misst af 2 keppnum en við tökum upp þráðin hér Kynnið ykkur [þetta](https://www.youtube.com/watch?v=_JVQOiw_OUU)
 Hér eru reglunar , kynnið ykkur þær vel þ.e nýtið ykkur þær (hakka) til að fá sem flest stig :-) [reglur](https://content.vexrobotics.com/docs/vrc-tower-takeover/GameManual-20190816.pdf)
 Bygging brautar [Hér](https://content.vexrobotics.com/docs/vrc-tower-takeover/FieldAssembly.pdf)
-Það 3. manna (kvk/kk) lið með stærri vélmenni stigagjöf er samkvæmt keppnisreglum
+3. manna (kvk/kk) lið með stærri vélmenni stigagjöf er samkvæmt keppnisreglum
 einkunn:
 
 - stigagjöf keppni: 40 stig
