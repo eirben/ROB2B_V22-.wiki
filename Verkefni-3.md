@@ -6,7 +6,7 @@ Skoðið þetta áður í Umhverfi okkar V5:
 1. File-Open Turtorials-**Configuring A Vision Sensor**
 1. File-Open Turtorials-**Tuning the vision sensor**
 
-1. **20 stig**, Búið til verkefni sem byggir á þessu: File-Open examples- Optical Sensing í Vex pro.
+1. **20 stig**, Búið til verkefni sem byggir á þessu: ***File-Open examples- Detecting Objects(Vision)*** í Vex pro.
 Sækið Grænan, bláan og rauðan tening úr keppnis kitti sem kennari lætur ykkur fá. 
 vélmennið á að prenta á skjá á íslensku það sem það skynjar t.d "**Þetta er blár hlutur**" 
 1. **20 stig**, Búið til project sem birtir videofeed frá vélmenni í símann ykkar :-) . Skoðið [þetta](https://kb.vex.com/hc/en-us/articles/360055918272--Connecting-the-V5-Vision-Sensor-to-a-Mobile-Device) 
